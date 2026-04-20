@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <defs>
+      <radialGradient id="g111" cx="75%" cy="50%" r="55%">
+        <stop offset="0%" stop-color="#646cff" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#646cff" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g211" cx="10%" cy="80%" r="40%">
+        <stop offset="0%" stop-color="#9499ff" stop-opacity="0.1"/>
+        <stop offset="100%" stop-color="#9499ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  <rect width="900" height="500" fill="#060012"/>
+  <line x1="0" y1="0" x2="0" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="45" y1="0" x2="45" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="90" y1="0" x2="90" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="135" y1="0" x2="135" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="180" y1="0" x2="180" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="225" y1="0" x2="225" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="270" y1="0" x2="270" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="315" y1="0" x2="315" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="360" y1="0" x2="360" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="405" y1="0" x2="405" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="450" y1="0" x2="450" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="495" y1="0" x2="495" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="540" y1="0" x2="540" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="585" y1="0" x2="585" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="630" y1="0" x2="630" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="675" y1="0" x2="675" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="720" y1="0" x2="720" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="765" y1="0" x2="765" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="810" y1="0" x2="810" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="855" y1="0" x2="855" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="900" y1="0" x2="900" y2="500" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="0" x2="900" y2="0" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="45" x2="900" y2="45" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="90" x2="900" y2="90" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="135" x2="900" y2="135" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="180" x2="900" y2="180" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="225" x2="900" y2="225" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="270" x2="900" y2="270" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="315" x2="900" y2="315" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="360" x2="900" y2="360" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="405" x2="900" y2="405" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="450" x2="900" y2="450" stroke="#646cff" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="495" x2="900" y2="495" stroke="#646cff" stroke-width="0.35" opacity="0.1"/>
+  <rect width="900" height="500" fill="url(#g111)"/>
+  <rect width="900" height="500" fill="url(#g211)"/>
+  <polygon points="660,150 700,240 675,240 715,350 630,255 660,255" fill="#646cff" opacity="0.2" stroke="#646cff" stroke-width="1" opacity_s="0.4"/>
+  <polygon points="660,165 695,240 673,240 708,335 636,260 662,260" fill="#646cff" opacity="0.1"/>
+  <line x1="520" y1="200" x2="600" y2="200" stroke="#646cff" stroke-width="1.5" opacity="0.35"/>
+  <line x1="510" y1="220" x2="600" y2="220" stroke="#9499ff" stroke-width="1" opacity="0.25"/>
+  <line x1="530" y1="240" x2="600" y2="240" stroke="#646cff" stroke-width="1" opacity="0.2"/>
+  <line x1="760" y1="200" x2="820" y2="200" stroke="#646cff" stroke-width="1.5" opacity="0.3"/>
+  <line x1="760" y1="220" x2="830" y2="220" stroke="#9499ff" stroke-width="1" opacity="0.2"/>
+  
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="#646cff" opacity="0.15"/>
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="none" stroke="#646cff" stroke-width="1" opacity="0.4"/>
+    <text x="70" y="57" font-family="monospace" font-size="14" font-weight="bold" fill="#646cff" text-anchor="middle" opacity="0.9">11</text>
+  
+    <rect x="105" y="36" width="136" height="30" rx="6" fill="#646cff" opacity="0.1"/>
+    <rect x="105" y="36" width="136" height="30" rx="6" fill="none" stroke="#646cff" stroke-width="0.8" opacity="0.3"/>
+    <text x="113" y="57" font-family="system-ui,sans-serif" font-size="12" fill="#646cff" opacity="0.75" letter-spacing="0.5">DEV TOOLS GUIDE</text>
+  <rect x="48" y="220" width="56" height="3" rx="1.5" fill="#646cff" opacity="0.85"/>
+  <circle cx="48" cy="235" r="2.5" fill="#646cff" opacity="0.25"/><circle cx="62" cy="235" r="2.5" fill="#646cff" opacity="0.37"/><circle cx="76" cy="235" r="2.5" fill="#646cff" opacity="0.49"/><circle cx="90" cy="235" r="2.5" fill="#646cff" opacity="0.61"/><circle cx="104" cy="235" r="2.5" fill="#646cff" opacity="0.73"/>
+  <text x="48" y="260" font-family="system-ui,sans-serif" font-size="37" font-weight="800" fill="white" opacity="0.95" letter-spacing="-0.5">Vite vs CRA</text>
+  <text x="50" y="478" font-family="system-ui,sans-serif" font-size="12" fill="#646cff" opacity="0.45" letter-spacing="1">rafaelsitompul.vercel.app — Vite vs CRA</text>
+  
+    <path d="M860 0 L900 0 L900 40" fill="none" stroke="#646cff" stroke-width="2.5" opacity="0.4"/>
+    <path d="M0 460 L0 500 L40 500" fill="none" stroke="#646cff" stroke-width="2" opacity="0.3"/>
+    <rect x="894" y="0" width="6" height="500" fill="#646cff" opacity="0.06"/>
+</svg>

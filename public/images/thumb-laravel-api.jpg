@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+      <radialGradient id="g105" cx="75%" cy="50%" r="55%">
+        <stop offset="0%" stop-color="#ff2d20" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#ff2d20" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g205" cx="10%" cy="80%" r="40%">
+        <stop offset="0%" stop-color="#ff6b65" stop-opacity="0.1"/>
+        <stop offset="100%" stop-color="#ff6b65" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  <rect width="600" height="340" fill="#150003"/>
+  <line x1="0" y1="0" x2="0" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="45" y1="0" x2="45" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="90" y1="0" x2="90" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="135" y1="0" x2="135" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="180" y1="0" x2="180" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="225" y1="0" x2="225" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="270" y1="0" x2="270" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="315" y1="0" x2="315" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="360" y1="0" x2="360" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="405" y1="0" x2="405" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="450" y1="0" x2="450" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="495" y1="0" x2="495" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="540" y1="0" x2="540" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="585" y1="0" x2="585" y2="340" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="0" x2="600" y2="0" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="45" x2="600" y2="45" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="90" x2="600" y2="90" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="135" x2="600" y2="135" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="180" x2="600" y2="180" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="225" x2="600" y2="225" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="270" x2="600" y2="270" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="315" x2="600" y2="315" stroke="#ff2d20" stroke-width="0.35" opacity="0.1"/>
+  <rect width="600" height="340" fill="url(#g105)"/>
+  <rect width="600" height="340" fill="url(#g205)"/>
+  <path d="M540 200 L700 200" stroke="#ff2d20" stroke-width="1.5" opacity="0.4" marker-end="url(#arr)"/>
+  <path d="M700 240 L540 240" stroke="#ff6b65" stroke-width="1.5" opacity="0.4"/>
+  <path d="M540 280 L700 280" stroke="#ff2d20" stroke-width="1.5" opacity="0.35"/>
+  <path d="M700 320 L540 320" stroke="#ff6b65" stroke-width="1.5" opacity="0.3"/>
+  <rect x="700" y="170" width="120" height="180" rx="10" fill="#ff2d20" opacity="0.07" stroke="#ff2d20" stroke-width="1" opacity_s="0.25"/>
+  <text x="720" y="240" font-family="monospace" font-size="11" fill="#ff2d20" opacity="0.5">GET /api</text>
+  <text x="720" y="265" font-family="monospace" font-size="11" fill="#ff6b65" opacity="0.4">POST</text>
+  <text x="720" y="290" font-family="monospace" font-size="11" fill="#ff2d20" opacity="0.4">PUT</text>
+  <text x="720" y="315" font-family="monospace" font-size="11" fill="#ff6b65" opacity="0.35">DELETE</text>
+  
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="#ff2d20" opacity="0.15"/>
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="none" stroke="#ff2d20" stroke-width="1" opacity="0.4"/>
+    <text x="70" y="57" font-family="monospace" font-size="14" font-weight="bold" fill="#ff2d20" text-anchor="middle" opacity="0.9">05</text>
+  
+    <rect x="105" y="36" width="144" height="30" rx="6" fill="#ff2d20" opacity="0.1"/>
+    <rect x="105" y="36" width="144" height="30" rx="6" fill="none" stroke="#ff2d20" stroke-width="0.8" opacity="0.3"/>
+    <text x="113" y="57" font-family="system-ui,sans-serif" font-size="12" fill="#ff2d20" opacity="0.75" letter-spacing="0.5">BACKEND TUTORIAL</text>
+  <rect x="48" y="149" width="56" height="3" rx="1.5" fill="#ff2d20" opacity="0.85"/>
+  <circle cx="48" cy="159" r="2.5" fill="#ff2d20" opacity="0.25"/><circle cx="62" cy="159" r="2.5" fill="#ff2d20" opacity="0.37"/><circle cx="76" cy="159" r="2.5" fill="#ff2d20" opacity="0.49"/><circle cx="90" cy="159" r="2.5" fill="#ff2d20" opacity="0.61"/><circle cx="104" cy="159" r="2.5" fill="#ff2d20" opacity="0.73"/>
+  <text x="48" y="176" font-family="system-ui,sans-serif" font-size="25" font-weight="800" fill="white" opacity="0.95" letter-spacing="-0.5">REST API Laravel</text>
+  <text x="50" y="318" font-family="system-ui,sans-serif" font-size="12" fill="#ff2d20" opacity="0.45" letter-spacing="1">rafaelsitompul.vercel.app — REST API Laravel</text>
+  
+    <path d="M560 0 L600 0 L600 40" fill="none" stroke="#ff2d20" stroke-width="2.5" opacity="0.4"/>
+    <path d="M0 300 L0 340 L40 340" fill="none" stroke="#ff2d20" stroke-width="2" opacity="0.3"/>
+    <rect x="594" y="0" width="6" height="340" fill="#ff2d20" opacity="0.06"/>
+</svg>

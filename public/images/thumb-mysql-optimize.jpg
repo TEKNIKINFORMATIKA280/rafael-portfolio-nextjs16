@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+      <radialGradient id="g107" cx="75%" cy="50%" r="55%">
+        <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g207" cx="10%" cy="80%" r="40%">
+        <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.1"/>
+        <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  <rect width="600" height="340" fill="#0f0900"/>
+  <line x1="0" y1="0" x2="0" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="45" y1="0" x2="45" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="90" y1="0" x2="90" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="135" y1="0" x2="135" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="180" y1="0" x2="180" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="225" y1="0" x2="225" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="270" y1="0" x2="270" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="315" y1="0" x2="315" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="360" y1="0" x2="360" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="405" y1="0" x2="405" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="450" y1="0" x2="450" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="495" y1="0" x2="495" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="540" y1="0" x2="540" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="585" y1="0" x2="585" y2="340" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="0" x2="600" y2="0" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="45" x2="600" y2="45" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="90" x2="600" y2="90" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="135" x2="600" y2="135" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="180" x2="600" y2="180" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="225" x2="600" y2="225" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="270" x2="600" y2="270" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/><line x1="0" y1="315" x2="600" y2="315" stroke="#f59e0b" stroke-width="0.35" opacity="0.1"/>
+  <rect width="600" height="340" fill="url(#g107)"/>
+  <rect width="600" height="340" fill="url(#g207)"/>
+  <ellipse cx="630" cy="175" rx="70" ry="18" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="1" opacity_s="0.3"/>
+  <rect x="560" y="175" width="140" height="60" fill="#f59e0b" opacity="0.06"/>
+  <ellipse cx="630" cy="235" rx="70" ry="18" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.25"/>
+  <rect x="560" y="235" width="140" height="55" fill="#f59e0b" opacity="0.05"/>
+  <ellipse cx="630" cy="290" rx="70" ry="18" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.2"/>
+  <rect x="560" y="290" width="140" height="50" fill="#f59e0b" opacity="0.04"/>
+  <ellipse cx="630" cy="340" rx="70" ry="18" fill="none" stroke="#f59e0b" stroke-width="0.8" opacity="0.2"/>
+  
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="#f59e0b" opacity="0.15"/>
+    <rect x="46" y="36" width="48" height="30" rx="6" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.4"/>
+    <text x="70" y="57" font-family="monospace" font-size="14" font-weight="bold" fill="#f59e0b" text-anchor="middle" opacity="0.9">07</text>
+  
+    <rect x="105" y="36" width="128" height="30" rx="6" fill="#f59e0b" opacity="0.1"/>
+    <rect x="105" y="36" width="128" height="30" rx="6" fill="none" stroke="#f59e0b" stroke-width="0.8" opacity="0.3"/>
+    <text x="113" y="57" font-family="system-ui,sans-serif" font-size="12" fill="#f59e0b" opacity="0.75" letter-spacing="0.5">DATABASE GUIDE</text>
+  <rect x="48" y="149" width="56" height="3" rx="1.5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="48" cy="159" r="2.5" fill="#f59e0b" opacity="0.25"/><circle cx="62" cy="159" r="2.5" fill="#f59e0b" opacity="0.37"/><circle cx="76" cy="159" r="2.5" fill="#f59e0b" opacity="0.49"/><circle cx="90" cy="159" r="2.5" fill="#f59e0b" opacity="0.61"/><circle cx="104" cy="159" r="2.5" fill="#f59e0b" opacity="0.73"/>
+  <text x="48" y="176" font-family="system-ui,sans-serif" font-size="25" font-weight="800" fill="white" opacity="0.95" letter-spacing="-0.5">Optimasi MySQL</text>
+  <text x="50" y="318" font-family="system-ui,sans-serif" font-size="12" fill="#f59e0b" opacity="0.45" letter-spacing="1">rafaelsitompul.vercel.app — Optimasi MySQL</text>
+  
+    <path d="M560 0 L600 0 L600 40" fill="none" stroke="#f59e0b" stroke-width="2.5" opacity="0.4"/>
+    <path d="M0 300 L0 340 L40 340" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.3"/>
+    <rect x="594" y="0" width="6" height="340" fill="#f59e0b" opacity="0.06"/>
+</svg>
